@@ -1,2 +1,11 @@
-# PoE2-Zoom-Hack
+# PoE2 Zoom Hack
+
 Download: soon
+
+Camera zoom hack for PoE2: out-of-combat zoom range up to 2.2x.
+
+Useful for map reading and boss patterns, reset with F7.
+
+Admin, game, INSERT, scroll to zoom beyond the game limit.
+
+Windows 10/11.
